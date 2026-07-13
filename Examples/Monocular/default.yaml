@@ -1,0 +1,39 @@
+# =============================================================================
+# pure_vo 默认配置文件
+# =============================================================================
+
+# 数据源：可选 "video"（视频文件）或 "image_dir"（图像序列）
+dataset:
+  source: "video"
+  video: ""                   # 当 source == "video" 时填写，例如 "/path/to/MH_01_easy.avi"
+  image_dir: ""               # 当 source == "image_dir" 时填写，例如 "/data/MH_01_easy/mav0/cam0/data"
+  image_ext: ".png"           # 图像扩展名
+  fps: 20.0                   # image_dir 模式下的虚拟帧率
+  loop: false                 # 视频结尾后是否循环（仅 video 模式）
+
+# 相机内参 yaml（camodocal 格式）
+camera:
+  yaml: "/media/sangfor/vdb/2/Examples/Monocular/camera.yaml"       # 相对路径或绝对路径
+
+# 前端参数（FrontendTracker）
+frontend:
+  max_cnt: 150                # 单帧最大特征数
+  min_dist: 30                # 特征点最小像素距离（Mask 抑制半径）
+  equalize: true              # 是否启用 CLAHE
+  f_threshold: 1.0            # F 检验 RANSAC 阈值
+  rows: 1024                  # 图像高（去畸变前）
+  cols: 1280                  # 图像宽（去畸变前）
+  focal_length: 40.0         # 归一化近似焦距（用于 rejectWithF）
+
+# 后端参数（BackendEstimator）
+backend:
+  max_iterations: 8           # Ceres 最大迭代次数
+  huber_loss_delta: 1.0       # Huber 损失函数 δ
+  pnp_min_inliers: 10         # PnP 最少内点数
+  min_parallax_pixel: 20.0    # 三角化最小像素视差
+  min_baseline: 0.05          # 三角化最小基线长度（归一化尺度）
+
+# 输出
+output:
+  show_track: true           # cv::imshow 显示特征追踪图
+  print_pose_every: 10        # 每 N 帧打印一次当前位姿

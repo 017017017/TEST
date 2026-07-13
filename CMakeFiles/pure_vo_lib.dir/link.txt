@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpure_vo_lib.a  CMakeFiles/pure_vo_lib.dir/src/FrontendTracker.cpp.o CMakeFiles/pure_vo_lib.dir/src/BackendEstimator.cpp.o CMakeFiles/pure_vo_lib.dir/src/ReprojectionFactor.cpp.o
+/usr/bin/ranlib libpure_vo_lib.a

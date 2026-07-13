@@ -1,0 +1,15 @@
+/media/sangfor/vdb/2/CMakeFiles/install/strip.dir
+/media/sangfor/vdb/2/CMakeFiles/install/local.dir
+/media/sangfor/vdb/2/CMakeFiles/install.dir
+/media/sangfor/vdb/2/CMakeFiles/list_install_components.dir
+/media/sangfor/vdb/2/CMakeFiles/pure_vo_lib.dir
+/media/sangfor/vdb/2/CMakeFiles/rebuild_cache.dir
+/media/sangfor/vdb/2/CMakeFiles/pure_vo.dir
+/media/sangfor/vdb/2/CMakeFiles/edit_cache.dir
+/media/sangfor/vdb/2/camera_model_build/CMakeFiles/install/strip.dir
+/media/sangfor/vdb/2/camera_model_build/CMakeFiles/install/local.dir
+/media/sangfor/vdb/2/camera_model_build/CMakeFiles/rebuild_cache.dir
+/media/sangfor/vdb/2/camera_model_build/CMakeFiles/edit_cache.dir
+/media/sangfor/vdb/2/camera_model_build/CMakeFiles/install.dir
+/media/sangfor/vdb/2/camera_model_build/CMakeFiles/camera_model.dir
+/media/sangfor/vdb/2/camera_model_build/CMakeFiles/list_install_components.dir

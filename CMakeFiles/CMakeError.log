@@ -1,0 +1,51 @@
+Determining if the pthread_create exist failed with the following output:
+Change Dir: /media/sangfor/vdb/2/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_24e16/fast"
+/usr/bin/make -f CMakeFiles/cmTC_24e16.dir/build.make CMakeFiles/cmTC_24e16.dir/build
+make[1]: Entering directory '/media/sangfor/vdb/2/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_24e16.dir/CheckSymbolExists.cxx.o
+/usr/bin/c++    -std=c++1z -o CMakeFiles/cmTC_24e16.dir/CheckSymbolExists.cxx.o -c /media/sangfor/vdb/2/CMakeFiles/CMakeTmp/CheckSymbolExists.cxx
+Linking CXX executable cmTC_24e16
+/opt/cmake-3.10/bin/cmake -E cmake_link_script CMakeFiles/cmTC_24e16.dir/link.txt --verbose=1
+/usr/bin/c++       CMakeFiles/cmTC_24e16.dir/CheckSymbolExists.cxx.o  -o cmTC_24e16 
+/usr/bin/ld: CMakeFiles/cmTC_24e16.dir/CheckSymbolExists.cxx.o: in function `main':
+CheckSymbolExists.cxx:(.text+0x1f): undefined reference to `pthread_create'
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_24e16.dir/build.make:98: cmTC_24e16] Error 1
+make[1]: Leaving directory '/media/sangfor/vdb/2/CMakeFiles/CMakeTmp'
+make: *** [Makefile:126: cmTC_24e16/fast] Error 2
+
+File /media/sangfor/vdb/2/CMakeFiles/CMakeTmp/CheckSymbolExists.cxx:
+/* */
+#include <pthread.h>
+
+int main(int argc, char** argv)
+{
+  (void)argv;
+#ifndef pthread_create
+  return ((int*)(&pthread_create))[argc];
+#else
+  (void)argc;
+  return 0;
+#endif
+}
+
+Determining if the function pthread_create exists in the pthreads failed with the following output:
+Change Dir: /media/sangfor/vdb/2/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_7c942/fast"
+/usr/bin/make -f CMakeFiles/cmTC_7c942.dir/build.make CMakeFiles/cmTC_7c942.dir/build
+make[1]: Entering directory '/media/sangfor/vdb/2/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_7c942.dir/CheckFunctionExists.cxx.o
+/usr/bin/c++    -DCHECK_FUNCTION_EXISTS=pthread_create   -std=c++1z -o CMakeFiles/cmTC_7c942.dir/CheckFunctionExists.cxx.o -c /media/sangfor/vdb/2/CMakeFiles/CheckLibraryExists/CheckFunctionExists.cxx
+Linking CXX executable cmTC_7c942
+/opt/cmake-3.10/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7c942.dir/link.txt --verbose=1
+/usr/bin/c++   -DCHECK_FUNCTION_EXISTS=pthread_create    CMakeFiles/cmTC_7c942.dir/CheckFunctionExists.cxx.o  -o cmTC_7c942 -lpthreads 
+/usr/bin/ld: cannot find -lpthreads
+collect2: error: ld returned 1 exit status
+make[1]: *** [CMakeFiles/cmTC_7c942.dir/build.make:98: cmTC_7c942] Error 1
+make[1]: Leaving directory '/media/sangfor/vdb/2/CMakeFiles/CMakeTmp'
+make: *** [Makefile:126: cmTC_7c942/fast] Error 2
+
+

@@ -1,0 +1,18 @@
+%YAML:1.0
+# ------------------------------------------------------------------
+# camodocal 格式相机内参（IR 相机 25Hz 占位参数，fx=40 / cx=640）
+# 实际部署时请用真实标定值替换 fx / fy / cx / cy / distortion。
+# ------------------------------------------------------------------
+model_type: PINHOLE
+distortion_parameters:
+   k1: 0.0
+   k2: 0.0
+   p1: 0.0
+   p2: 0.0
+projection_parameters:
+   fx: 40.0
+   fy: 40.0
+   cx: 640.0
+   cy: 512.0
+image_width: 1280
+image_height: 1024
